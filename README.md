@@ -12,8 +12,11 @@ Mình xây những công cụ giải quyết việc hằng ngày: chuyển tệp
 
 ## Dự án công khai
 
+- **[4096](https://game-4096.swirlingkiwi32.chatgpt.site)** — Game ghép số offline. [Chơi thử bàn 4×4](https://game-4096.swirlingkiwi32.chatgpt.site/#choi-thu) ngay trên web, không cần cài đặt.
 - **[Tool Xịn](https://github.com/toolxin/toolxin.github.io)** — Website giới thiệu các công cụ và quy trình làm nội dung cho nhà sáng tạo.
 - **[Lunar](https://github.com/XRYJ-KG/Lunar)** — Trang hồ sơ cá nhân dạng tĩnh, viết bằng HTML, CSS và JavaScript, có liên kết nhanh và điều khiển nhạc nền.
+
+<a href="https://game-4096.swirlingkiwi32.chatgpt.site/#choi-thu"><img src="https://game-4096.swirlingkiwi32.chatgpt.site/ban-choi.jpg" alt="Ảnh bàn chơi thử 4096, có điểm và các nút di chuyển" width="250"></a>
 
 ## Cách mình làm
 
