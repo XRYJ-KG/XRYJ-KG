@@ -12,13 +12,15 @@ Mình xây những công cụ giải quyết việc hằng ngày: chuyển tệp
 
 ## Dự án công khai
 
-- **[4096](https://game-4096.swirlingkiwi32.chatgpt.site)** — Game ghép số offline. [Chơi thử bàn 4×4](https://game-4096.swirlingkiwi32.chatgpt.site/#choi-thu) ngay trên web, không cần cài đặt.
-- **[Tool Xịn](https://github.com/toolxin/toolxin.github.io)** — Website giới thiệu các công cụ và quy trình làm nội dung cho nhà sáng tạo.
-- **[Lunar](https://github.com/XRYJ-KG/Lunar)** — Trang hồ sơ cá nhân dạng tĩnh, viết bằng HTML, CSS và JavaScript, có liên kết nhanh và điều khiển nhạc nền.
+**4096** · Game ghép số offline. [Chơi thử bàn 4×4 ↗](https://game-4096.swirlingkiwi32.chatgpt.site/#choi-thu)
+
+**Tool Xịn** · Công cụ dành cho nhà sáng tạo. [Xem dự án ↗](https://github.com/toolxin/toolxin.github.io)
+
+**Lunar** · Trang cá nhân với liên kết nhanh và nhạc nền. [Mở Lunar ↗](https://xryj-kg.github.io/Lunar/) · [Mã nguồn](https://github.com/XRYJ-KG/Lunar)
 
 ### 4096 · Mẫu giao diện
 
-![Mẫu thiết kế 4096 nền kính sáng, neon xanh ngọc](./4096-neon-xanh-ngoc.jpg)
+<a href="./4096-neon-xanh-ngoc.jpg"><img src="./4096-neon-xanh-ngoc.jpg" alt="Mẫu thiết kế 4096 nền kính sáng, neon xanh ngọc" width="320"></a>
 
 *Ảnh minh họa thiết kế. [Bản chơi thử 4×4](https://game-4096.swirlingkiwi32.chatgpt.site/#choi-thu) giữ nguyên giao diện hiện tại.*
 
