@@ -1,16 +1,20 @@
-## Hi there 👋
+# Ying Jun
 
-<!--
-**XRYJ-KG/XRYJ-KG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Phát triển ứng dụng độc lập · Android, Windows và công cụ AI**
 
-Here are some ideas to get you started:
+Mình xây những công cụ giải quyết việc hằng ngày: chuyển tệp giữa các thiết bị, làm việc gọn hơn trên Windows và chơi game không cần mạng. Mình ưu tiên giao diện tiếng Việt rõ ràng, ít bước thao tác và dùng tốt trên thiết bị phổ thông.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Mình đang xây dựng
+
+- **Ứng dụng Android và Windows:** Tiện ích nhẹ, thao tác trực quan và ưu tiên xử lý trên thiết bị khi phù hợp.
+- **Game offline:** Game giải đố dễ bắt đầu, có chiều sâu để chơi lâu.
+- **Công cụ AI cho nhà sáng tạo:** Giảm thao tác lặp khi chuẩn bị nội dung, âm thanh và video.
+
+## Cách mình làm
+
+**Làm bản chạy được → thử trên thiết bị thật → sửa từ phản hồi.**  
+Mình thích công cụ mở lên là hiểu cách dùng và không cần tài khoản khi tính năng có thể chạy offline.
+
+---
+
+**EN** · Independent developer building lightweight Android and Windows apps, offline puzzle games, and AI tools for creators.
