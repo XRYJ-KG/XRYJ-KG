@@ -10,6 +10,11 @@ Mình xây những công cụ giải quyết việc hằng ngày: chuyển tệp
 - **Game offline:** Game giải đố dễ bắt đầu, có chiều sâu để chơi lâu.
 - **Công cụ AI cho nhà sáng tạo:** Giảm thao tác lặp khi chuẩn bị nội dung, âm thanh và video.
 
+## Dự án công khai
+
+- **[Tool Xịn](https://github.com/toolxin/toolxin.github.io)** — Website giới thiệu các công cụ và quy trình làm nội dung cho nhà sáng tạo.
+- **[Lunar](https://github.com/XRYJ-KG/Lunar)** — Trang hồ sơ cá nhân dạng tĩnh, viết bằng HTML, CSS và JavaScript, có liên kết nhanh và điều khiển nhạc nền.
+
 ## Cách mình làm
 
 **Làm bản chạy được → thử trên thiết bị thật → sửa từ phản hồi.**  
